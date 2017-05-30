@@ -1,4 +1,4 @@
-First, ssh to the machine 
+First, ssh to the machine (only possible via VPN or from HPI) 
 
 `ssh place-recognizer-students@172.16.18.178`
 
