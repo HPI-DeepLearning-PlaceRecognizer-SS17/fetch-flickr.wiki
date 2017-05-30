@@ -10,7 +10,7 @@ You can use my environment if you don't make any big changes, mxnet is already r
 
 `mkvirtualenv my_new_env`
 
-In your new environment you can install the version I installed (which seems to run fine) mxnet using
+In your new environment you can install the version I installed mxnet (which seems to run fine) using
 
 `pip install mxnet-cu80mkl`
 
